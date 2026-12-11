@@ -30,6 +30,10 @@ Alternatively, Activity might become "product" in FA. Project still becomes a di
 
 ## Relationships
 
+**Tests:** UAT-TIME-002
+
+**Use Cases:** `ksf_FA_Timesheets/ProjectDcs/UC-TIME-002-import-orangehrm-timesheets.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

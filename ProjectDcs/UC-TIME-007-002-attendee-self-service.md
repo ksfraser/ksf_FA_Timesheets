@@ -1,6 +1,6 @@
 # UC-TIME-007-002 — Regular attendee files their own time from a closed event
 
-@BABOK Related: BR-007; FR-TIME-007-003 (self-service path); FR-CAL-007-003
+@BABOK Related: UC-TIME-007-002, BR-007, FR-TIME-007-003
 (classification, for choosing the attendee's own track).
 Status: Approved — BABOK; implementation parks next stage.
 Module: ksf_FA_Timesheets.
@@ -30,3 +30,10 @@ Module: ksf_FA_Timesheets.
 
 ## Acceptance
 - ARI: external attendee logs 1 row vs their own project; retry -> 0 new.
+
+## Relationships
+
+**Parent:** `ksf_FA_Timesheets/ProjectDcs/BR-007_cross-module-event-close-hook.md`
+**Children:** _none_
+**Requirements covered:** FR-TIME-007-003
+**Tests:** UAT-TIME-007-002

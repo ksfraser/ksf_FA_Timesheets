@@ -1,6 +1,6 @@
 # UC-TIME-007-001 — Admin bulk-closes time for a project team meeting
 
-@BABOK Related: BR-007; FR-TIME-007-002 (bulk member rows); FR-CAL-007-003
+@BABOK Related: UC-TIME-007-001, BR-007, FR-TIME-007-002
 (classification); UC-CAL-007-001 (anchor flow this responds to).
 Status: Approved — BABOK; implementation parks next stage.
 Module: ksf_FA_Timesheets (subscriber VIA `ksf_event_closed`).
@@ -30,3 +30,10 @@ Module: ksf_FA_Timesheets (subscriber VIA `ksf_event_closed`).
 ## Acceptance
 - ARI: 3 members -> uncheck 1 -> exactly 2 rows; one transaction.
 - BON: re-delivery of the same broadcast -> 0 new rows.
+
+## Relationships
+
+**Parent:** `ksf_FA_Timesheets/ProjectDcs/BR-007_cross-module-event-close-hook.md`
+**Children:** _none_
+**Requirements covered:** FR-TIME-007-002
+**Tests:** UAT-TIME-007-001

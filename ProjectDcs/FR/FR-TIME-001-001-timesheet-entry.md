@@ -87,3 +87,8 @@ foreach ($dailyHours as $dayHours) {
     }
 }
 ```
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Timesheets/ProjectDcs/UC-TIME-001-time-tracking.md`
+**Tests:** UAT-TIME-001

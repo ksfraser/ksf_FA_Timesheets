@@ -33,3 +33,8 @@ admin, and without pushing the close through the bulk flow.
   active.
 - BON: member attendee uses the pre-set task; second attempt -> 0 new rows.
 - CAN: attempting the action on an OPEN event is refused with no write.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Timesheets/ProjectDcs/UC-TIME-007-002-attendee-self-service.md`
+**Tests:** UAT-TIME-007-002

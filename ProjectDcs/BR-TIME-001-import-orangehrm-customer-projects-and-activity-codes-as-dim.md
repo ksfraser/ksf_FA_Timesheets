@@ -20,6 +20,10 @@ This will allow timesheets to become billable.
 
 ## Relationships
 
+**Tests:** UAT-TIME-001
+
+**Use Cases:** `ksf_FA_Timesheets/ProjectDcs/UC-TIME-001-time-tracking.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

@@ -1,5 +1,7 @@
 # UAT-TIME-001 - Time Tracking UAT Plan
 
+@BABOK Related: UAT-TIME-001, UC-TIME-001, BR-TIME-001, FR-TIME-001-001, FR-TIME-001-002
+
 ## User Acceptance Testing
 
 **Module**: Timesheets
@@ -70,3 +72,10 @@
 | Employee | | | |
 | Manager | | | |
 | Backup Manager | | | |
+
+## Relationships
+
+**Parent:** `ksf_FA_Timesheets/ProjectDcs/UC-TIME-001-time-tracking.md`
+**Children:** _none_
+**Requirements covered:** BR-TIME-001, FR-TIME-001-001, FR-TIME-001-002
+**Tests:** _none_

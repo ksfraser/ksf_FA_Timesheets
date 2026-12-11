@@ -52,3 +52,8 @@ hook_invoke_all('timesheet_export_payroll', [
 
 - FR-APPROVAL-001-001: Approval chain engine
 - FR-TIME-001-001: Timesheet entry
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Timesheets/ProjectDcs/UC-TIME-001-time-tracking.md`
+**Tests:** UAT-TIME-001

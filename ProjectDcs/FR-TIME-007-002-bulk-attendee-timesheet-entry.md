@@ -40,3 +40,8 @@ privilege:
 - BRO: untracked meeting, no responder -> all N attendees offered (fallback);
   closer unchecks 1 -> N-1 rows.
 - CAN: retriggering the same event with all 3 already present -> 0 new rows.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Timesheets/ProjectDcs/UC-TIME-007-001-admin-bulk-close-time.md`
+**Tests:** UAT-TIME-007-001
